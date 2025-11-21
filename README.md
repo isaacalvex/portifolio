@@ -31,7 +31,7 @@ O site está dividido em quatro seções principais, acessíveis através da nav
 3.  **Projetos** (Contém a apresentação dos projetos de design e seus links)
 4.  **Contato**
 
-## Referências e Agradecimentos
+## Referências
 
 A construção deste projeto foi baseada em conceitos adquiridos em aulas e materiais de estudo de alta qualidade:
 
